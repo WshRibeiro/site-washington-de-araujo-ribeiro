@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Configuração de caracteres e responsividade para dispositivos móveis -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Washington de Araujo Ribeiro</title>
+    
+    <!-- Importação do arquivo CSS externo para o layout e o tema (claro/escuro) -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho e Navegação: Menu fixo presente em todas as páginas -->
+    <header>
+        <nav>
+            <!-- Botão Hambúrguer: Aparece apenas em telas pequenas via CSS -->
+            <button id="menu-mobile-btn" class="mobile-only">☰ Menu</button>
+            
+            <!-- Lista de navegação com ID para o JavaScript controlar a visibilidade no celular -->
+            <ul id="nav-links">
+                <li><a href="index.html">Sobre mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <!-- Botão de Interação: Alternância de tema gerenciada por JavaScript -->
+                <li><button id="btn-tema">Modo Escuro 🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal: Informações Pessoais, Foto e Hobbies -->
+    <main>
+        <!-- Seção: Apresentação Pessoal (Currículo Online) -->
+        <section id="sobre">
+            <h1>Sobre Mim</h1>
+            <!-- Imagem de perfil obrigatória armazenada na pasta img -->
+            <img src="img/Imagem_WshLapTop.jpg" alt="Foto de Washington de Araujo Ribeiro" width="200">
+            <p>Olá! Meu nome é <strong>Washington de Araujo Ribeiro</strong>, Brasileiro, Pernambucano, 46 anos e sou estudante de <strong>Engenharia de Software na UNINTER</strong>.</p>
+        </section>
+
+        <!-- Seção: Hobbies e Interesses (Atendimento ao requisito 4) -->
+        <section id="hobbies">
+            <h2>Meus Hobbies e Interesses</h2>
+            <p>
+                Paralelamente ao mundo da programação, sou um entusiasta da tecnologia e gosto de ocupar meu pouco tempo livre com 
+                jogos que estimulam o raciocínio, geopolítica, história, psicologia e música. 
+                Também gosto de pesquisar sobre métodos e práticas que buscam o equilíbrio tanto físico como o mental. 
+            </p>
+        </section>
+    </main>
+
+    <!-- Rodapé: Identificação do autor e ano de desenvolvimento -->
+    <footer>
+        <p>&copy; 2026 - Desenvolvido por Washington de Araujo Ribeiro</p>
+    </footer>
+
+    <!-- Importação do JavaScript: Carregado ao final para não travar o carregamento do HTML -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Define a codificação de caracteres e a responsividade da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formação - Washington de Araujo Ribeiro</title>
+    
+    <!-- Vinculação do arquivo CSS externo para estilização visual -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cabeçalho com o menu de navegação unificado e botão de alternância de tema -->
+    <header>
+        <nav>
+            <!-- Botão para abrir/fechar menu no celular -->
+        <button id="menu-mobile-btn" class="mobile-only">☰ Menu</button>
+            <ul>
+                <li><a href="index.html">Sobre mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <!-- Botão que aciona a troca de tema (Claro/Escuro) via JavaScript -->
+                <li><button id="btn-tema">Modo Escuro 🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+<main>
+    <!-- Título principal da seção de contato -->
+    <h1>Entre em Contato</h1>
+
+    <!-- Início do formulário de contato com ID para manipulação via JavaScript -->
+    <form id="formContato">
+        
+        <!-- Campo para entrada do nome do usuário -->
+        <div style="margin-bottom: 15px;">
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" style="width: 100%; padding: 8px;">
+        </div>
+
+        <!-- Campo para entrada do e-mail com validação básica de tipo -->
+        <div style="margin-bottom: 15px;">
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" style="width: 100%; padding: 8px;">
+        </div>
+
+        <!-- Campo de texto para a mensagem do usuário -->
+        <div style="margin-bottom: 15px;">
+            <label for="mensagem">Mensagem:</label><br>
+            <textarea id="mensagem" name="mensagem" rows="4" style="width: 100%; padding: 8px;"></textarea>
+        </div>
+
+        <!-- Botão de submissão do formulário -->
+        <button type="submit">Enviar Mensagem</button>
+    
+        <!-- Elemento de parágrafo onde o JavaScript exibirá mensagens de erro ou sucesso -->
+        <p id="feedback" style="margin-top: 15px; font-weight: bold; min-height: 20px;"></p>
+    </form>
+</main>
+
+    <!-- Inclusão do arquivo JavaScript para lógica de validação e interação -->
+    <script src="js/script.js"></script>
+</body>
+</html>

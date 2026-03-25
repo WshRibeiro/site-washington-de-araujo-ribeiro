@@ -1,0 +1,167 @@
+/* ============================================================
+   CONFIGURAÇÕES GLOBAIS E VARIÁVEIS
+   ============================================================ */
+:root {
+    --primary-color: #649883;    /* Verde claro profissional */
+    --accent-color: #34cddb;     /* Azul claro para destaques */
+    --bg-light: #f4f7f6;         /* Fundo suave */
+    --text-light: #333333;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-light);
+    line-height: 1.6;
+    transition: background 0.3s, color 0.3s; /* Suaviza a troca de tema */
+}
+
+/* ============================================================
+   HEADER E NAVEGAÇÃO (DIAGRAMAÇÃO FIXA)
+   ============================================================ */
+header {
+    background-color: var(--primary-color);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+}
+
+#nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center;
+}
+
+#nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+#nav-links a:hover {
+    color: var(--accent-color);
+}
+
+/* ============================================================
+   CONTEÚDO PRINCIPAL (LAYOUT EM CARD)
+   ============================================================ */
+main {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 40px;
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+h1, h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    border-left: 5px solid var(--accent-color);
+    padding-left: 15px;
+}
+
+/* Estilização da Foto de Perfil */
+.foto-perfil img {
+    border-radius: 50%; /* Foto circular */
+    border: 4px solid var(--accent-color);
+    display: block;
+    margin: 0 auto 20px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.foto-perfil img:hover {
+    transform: scale(1.05); /* Efeito de zoom suave */
+}
+
+/* ============================================================
+   MODO ESCURO (DARK MODE)
+   ============================================================ */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode main {
+    background-color: #1e1e1e;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+body.dark-mode h1, body.dark-mode h2 {
+    color: var(--accent-color);
+}
+
+/* Botão de Tema */
+#btn-tema {
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: filter 0.3s;
+}
+
+#btn-tema:hover {
+    filter: brightness(1.2);
+}
+
+/* ============================================================
+   RESPONSIVIDADE (MENU MOBILE)
+   ============================================================ */
+.mobile-only { display: none; }
+
+@media (max-width: 768px) {
+    main { margin: 20px; padding: 20px; }
+    
+    .mobile-only { 
+        display: block; 
+        background: none; 
+        color: white; 
+        font-size: 1.5rem; 
+        border: none;
+    }
+
+    #nav-links {
+        display: none; /* Esconde para o JS ativar */
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: var(--primary-color);
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    #nav-links.active { display: flex; }
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #888;
+    font-size: 0.9rem;
+}

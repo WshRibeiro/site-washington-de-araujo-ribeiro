@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Configurações básicas: codificação de caracteres e ajuste de tela para dispositivos móveis -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formação - Washington de Araujo Ribeiro</title>
+    
+    <!-- Link para o arquivo CSS que controla o design e o Modo Escuro/Claro -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cabeçalho contendo o menu de navegação principal do site -->
+    <header>
+        <nav>
+            <!-- Botão para abrir/fechar menu no celular -->
+        <button id="menu-mobile-btn" class="mobile-only">☰ Menu</button>
+            <ul>
+                <!-- Links de navegação entre as páginas do portfólio -->
+                <li><a href="index.html">Sobre mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <!-- Botão que permite ao usuário alternar o tema via JavaScript -->
+                <li><button id="btn-tema">Modo Escuro 🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal da página de Formação -->
+    <main>
+        <section>
+            <h1>Minha Formação Acadêmica</h1>
+            
+            <!-- Bloco de informações sobre a graduação atual -->
+            <div class="card-formacao">
+                <h3>Graduação em Engenharia de Software</h3>
+                <p><strong>Instituição:</strong> UNINTER</p>
+                <p><strong>Status:</strong> Em andamento (Previsão: 2030)</p>
+            </div>
+
+            <!-- Linha horizontal para separação visual dos itens de formação -->
+            <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+
+            <!-- Bloco para cursos extras e certificados complementares -->
+            <div class="card-formacao">
+                <h3>Curso Complementar: Web Design</h3>
+                <p><strong>Instituição:</strong> Alura / Udemy / Escola</p>
+                <p><strong>Carga Horária:</strong> 40 horas</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé com informações de direitos autorais e nome do aluno -->
+    <footer>
+        <p>&copy; 2026 - Desenvolvido por Washington de Araujo Ribeiro</p>
+    </footer>
+
+    <!-- Importação do script JavaScript para funcionalidades de tema e validação -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Configuração de caracteres especiais e ajuste de escala para dispositivos móveis -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Washington de Araujo Ribeiro</title>
+    
+    <!-- Vinculação do CSS externo para manter o design consistente em todas as páginas -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cabeçalho com o menu de navegação unificado e botão de alternância de tema -->
+    <header>
+        <nav>
+            <!-- Botão para abrir/fechar menu no celular -->
+        <button id="menu-mobile-btn" class="mobile-only">☰ Menu</button>
+            <ul>
+                <li><a href="index.html">Sobre mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <!-- Botão que aciona a troca de tema (Claro/Escuro) via JavaScript -->
+                <li><button id="btn-tema">Modo Escuro 🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Área principal com a listagem dos trabalhos realizados -->
+    <main>
+        <section>
+            <h1>Meus Projetos</h1>
+            <p>Confira abaixo alguns dos projetos que desenvolvi durante o curso:</p>
+
+            <!-- Grid de layout para exibir os projetos lado a lado (estilização inline para estrutura) -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px;">
+                
+                <!-- Descrição do Projeto 1: Exemplo de aplicação de lógica JS -->
+                <div style="border: 1px solid #ddd; padding: 15px; border-radius: 5px;">
+                    <h3>Calculadora JavaScript</h3>
+                    <p>Um projeto simples utilizando lógica de programação pura.</p>
+                    <a href="#" style="color: #3498db;">Ver no GitHub</a>
+                </div>
+
+                <!-- Descrição do Projeto 2: Exemplo de foco em Web Design e Layout -->
+                <div style="border: 1px solid #ddd; padding: 15px; border-radius: 5px;">
+                    <h3>Página de Captura</h3>
+                    <p>Landing page focada em conversão e design responsivo.</p>
+                    <a href="#" style="color: #3498db;">Ver no GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé padrão com créditos de desenvolvimento -->
+    <footer>
+        <p>&copy; 2026 - Desenvolvido por Washington de Araujo Ribeiro</p>
+    </footer>
+
+    <!-- Script obrigatório para habilitar o modo escuro e outras interações nesta página -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
